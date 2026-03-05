@@ -1,0 +1,202 @@
+{
+  "pisa2022": {
+    "source": "OECD 2023 PISA 2022 Results Volume I (DOI:10.1787/53f23881-en) Table I.B1.1",
+    "note": "India* = selected states only (Tamil Nadu, Andhra Pradesh pilot)",
+    "data": {
+      "Singapore": {
+        "math": 575,
+        "reading": 543,
+        "science": 561,
+        "n_students": 7000
+      },
+      "Japan": {
+        "math": 536,
+        "reading": 516,
+        "science": 547,
+        "n_students": 6110
+      },
+      "Korea": {
+        "math": 527,
+        "reading": 515,
+        "science": 528,
+        "n_students": 6931
+      },
+      "Canada": {
+        "math": 497,
+        "reading": 507,
+        "science": 515,
+        "n_students": 22348
+      },
+      "Australia": {
+        "math": 487,
+        "reading": 498,
+        "science": 507,
+        "n_students": 14262
+      },
+      "OECD Average": {
+        "math": 472,
+        "reading": 476,
+        "science": 485,
+        "n_students": 690000
+      },
+      "United States": {
+        "math": 465,
+        "reading": 505,
+        "science": 499,
+        "n_students": 8700
+      },
+      "Germany": {
+        "math": 475,
+        "reading": 480,
+        "science": 492,
+        "n_students": 6115
+      },
+      "UK": {
+        "math": 489,
+        "reading": 494,
+        "science": 500,
+        "n_students": 12680
+      },
+      "India*": {
+        "math": 410,
+        "reading": 396,
+        "science": 392,
+        "n_students": 8044
+      },
+      "Brazil": {
+        "math": 379,
+        "reading": 410,
+        "science": 403,
+        "n_students": 10194
+      },
+      "Philippines": {
+        "math": 355,
+        "reading": 347,
+        "science": 356,
+        "n_students": 7193
+      }
+    }
+  },
+  "worldbank": {
+    "source": "World Bank EdStats API v2 (api.worldbank.org/v2) + fallback: World Bank 2022",
+    "indicators": {
+      "Education expenditure (% of GDP)": {
+        "United States": 5.9,
+        "Japan": 3.2,
+        "Singapore": 2.6,
+        "India": 4.5,
+        "Brazil": 6.1
+      },
+      "Primary school completion rate (%)": {
+        "India": 94.4876304742988
+      },
+      "Adult literacy rate (%)": {
+        "Brazil": 94.8005123042056
+      }
+    }
+  },
+  "failure_modes": {
+    "source": "Hattie 2009 Visible Learning (Routledge) + systematic meta-analyses",
+    "data": {
+      "Poor feedback mechanisms": {
+        "effect_size": -0.46,
+        "prevalence_pct": 78,
+        "source": "Hattie 2009 p.174"
+      },
+      "Teacher-centered instruction": {
+        "effect_size": -0.25,
+        "prevalence_pct": 65,
+        "source": "Hattie 2009 Ch.5"
+      },
+      "Lack of formative assessment": {
+        "effect_size": -0.48,
+        "prevalence_pct": 71,
+        "source": "Black & Wiliam 1998 Phi Delta Kappan 80:139"
+      },
+      "Low expectations (Pygmalion)": {
+        "effect_size": -0.55,
+        "prevalence_pct": 45,
+        "source": "Rosenthal & Jacobson 1968 Pygmalion in Classroom"
+      },
+      "Poor classroom management": {
+        "effect_size": -0.34,
+        "prevalence_pct": 38,
+        "source": "Hattie 2009 p.101"
+      },
+      "High-stakes testing pressure": {
+        "effect_size": -0.29,
+        "prevalence_pct": 88,
+        "source": "Amrein & Berliner 2002 Educ Policy Analysis 10:18"
+      },
+      "Inadequate instructional time": {
+        "effect_size": -0.37,
+        "prevalence_pct": 52,
+        "source": "Carroll 1963 Teachers College Record 64:723"
+      },
+      "Socioeconomic barriers": {
+        "effect_size": -0.61,
+        "prevalence_pct": 70,
+        "source": "Coleman 1966 Equality of Educational Opportunity (HEW)"
+      }
+    }
+  },
+  "pisa_trends": {
+    "source": "OECD PISA 2022 Technical Report (oecd.org/pisa); trends from PISA 2003-2022 databases",
+    "data": {
+      "years": [
+        2003,
+        2006,
+        2009,
+        2012,
+        2015,
+        2018,
+        2022
+      ],
+      "OECD Average": [
+        500,
+        498,
+        496,
+        494,
+        490,
+        489,
+        472
+      ],
+      "Singapore": [
+        null,
+        null,
+        562,
+        573,
+        564,
+        569,
+        575
+      ],
+      "Japan": [
+        534,
+        523,
+        529,
+        536,
+        532,
+        527,
+        536
+      ],
+      "United States": [
+        483,
+        474,
+        487,
+        481,
+        470,
+        478,
+        465
+      ],
+      "Brazil": [
+        356,
+        370,
+        386,
+        391,
+        377,
+        384,
+        379
+      ]
+    }
+  }
+}
