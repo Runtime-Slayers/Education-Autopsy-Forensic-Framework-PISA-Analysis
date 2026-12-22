@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Education-Autopsy-Forensic-Framework-PISA-Analysis"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Education-Autopsy-Forensic-Framework-PISA-Analysis)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Education-Autopsy-Forensic-Framework-PISA-Analysis"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
